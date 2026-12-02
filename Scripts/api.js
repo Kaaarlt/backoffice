@@ -70,8 +70,9 @@ export async function login({ email, password }) {
     method: "POST",
     body: { email, password },
   });
+
   localStorage.setItem(TOKEN_KEY, data.token);
-  localStorage.setItem(USER_KEY, JSON.stringify(data.user));
+  localStorage.setItem(USER_KEY, JSON.stringify(data.userPublicData));
   return data;
 }
 

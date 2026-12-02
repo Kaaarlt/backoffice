@@ -1,7 +1,6 @@
 import {
   requireAuth,
   logout,
-  getUser,
   getProjects,
   getProjectById,
   createProject,
@@ -137,7 +136,6 @@ function init() {
     const project = {
       title: form.elements.title.value.trim(),
       description: form.elements.description.value.trim(),
-      userId: getUser()?.id,
       technologies: parseList(form.elements.technologies.value),
       images: parseList(form.elements.images.value),
     };
